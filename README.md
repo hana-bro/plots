@@ -1,9 +1,9 @@
 ## TASK 1
 ![Fig. 1](https://kbroman.org/topten_worstgraphs/kim_fig1.png)
->source: *Kim OY, et al. (2012) Higher levels of serum triglyceride and dietary carbohydrate intake are associated with smaller LDL particle size in healthy Korean women. Nutrition Research and Practice 6:120-125, Figure 1* from https://kbroman.org/topten_worstgraphs/
+>**Source:** *Kim OY, et al. (2012) Higher levels of serum triglyceride and dietary carbohydrate intake are associated with smaller LDL particle size in healthy Korean women. Nutrition Research and Practice 6:120-125, Figure 1* **from** https://kbroman.org/topten_worstgraphs/
 
 ![Fig. 2](https://mdpi-res.com/insects/insects-04-00506/article_deploy/html/images/insects-04-00506-g001.png)
-> source: *Noland, J.E.; Breitenbach, J.E.; Popham, H.J.R.; Hum-Musser, S.M.; Vogel, H.; Musser, R.O. Gut Transcription in Helicoverpa zea is Dynamically Altered in Response to Baculovirus Infection. Insects 2013, 4, 506-520.* from https://doi.org/10.3390/insects4030506]
+>**Source:** *Noland, J.E.; Breitenbach, J.E.; Popham, H.J.R.; Hum-Musser, S.M.; Vogel, H.; Musser, R.O. Gut Transcription in Helicoverpa zea is Dynamically Altered in Response to Baculovirus Infection. Insects 2013, 4, 506-520.* **from** https://doi.org/10.3390/insects4030506]
 
 ## TASK 2
 I think these figures are "bad" because they use not necessarily the most suitable type of plots to present the data, therefore making it harder to interpret, while the general idea behind visualizing the data with plots is to make it more understandable.
