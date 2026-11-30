@@ -1,4 +1,3 @@
-<p align='justify'>
 ## TASK 1
 Figure 1:
 ![Fig. 1](https://kbroman.org/topten_worstgraphs/kim_fig1.png)
@@ -7,7 +6,7 @@ Figure 1:
 Figure 2:
 ![Fig. 2](https://mdpi-res.com/insects/insects-04-00506/article_deploy/html/images/insects-04-00506-g001.png)
 >**Source:** *Noland, J.E.; Breitenbach, J.E.; Popham, H.J.R.; Hum-Musser, S.M.; Vogel, H.; Musser, R.O. Gut Transcription in Helicoverpa zea is Dynamically Altered in Response to Baculovirus Infection. Insects 2013, 4, 506-520.* **from** https://doi.org/10.3390/insects4030506
-
+<p align='justify'>
 ## TASK 2
 I think these figures are "bad" because they use not necessarily the most suitable type of plots to present the data, therefore making it harder to interpret, while the general idea behind visualizing the data with plots is to make it more understandable.
 
