@@ -9,7 +9,8 @@ Figure 2:
 <p align='justify'>
 ## TASK 2
 I think these figures are "bad" because they use not necessarily the most suitable type of plots to present the data, therefore making it harder to interpret, while the general idea behind visualizing the data with plots is to make it more understandable.
-
+</p>
+<p align='justify'>
 ## TASK 3
 For the first figure, instead of barplot with lots of narrow bars I would go for scatter plot - it would show all of the single data as individual points as well as show the distribution of it and accumulation around the means. I would also remove the information about the mean sizes that is written under the X axis since it is almost exactly repeated in the description of the figure (it just needs the information about value ranges to be added there) and in that place put the labels of the groups instead of placing them above the bars on the plot. I would also start the Y axis from the 0 and simply just break the scale - but it is my personal preference, not a must. Lastly, I would add either different colors or use different shapes of symbols to differentiate the data from the groups or maybe even combine these two methods.
 
