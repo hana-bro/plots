@@ -1,4 +1,4 @@
-<div style='text-align: justify;'>
+<div align: 'justify'>
 ## TASK 1
 Figure 1:
 ![Fig. 1](https://kbroman.org/topten_worstgraphs/kim_fig1.png)
